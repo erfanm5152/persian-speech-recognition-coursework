@@ -1,0 +1,32 @@
+# Frozen encoder and fine-tuned wav2vec 2.0
+
+## Problem
+
+Measure the impact of freezing or updating the pretrained encoder on Persian recognition.
+
+## Approach
+
+Normalize text and prepare a character vocabulary and padded CTC batches. Train the frozen-encoder and full fine-tuning stages, then evaluate greedy and beam search configurations with sample transcripts.
+
+```mermaid
+flowchart LR
+    A["Prepare waveforms and transcripts"]
+    B["Train frozen or fully fine-tuned model"]
+    C["Apply greedy or beam decoding"]
+    D["Compare WER and example errors"]
+    A --> B --> C --> D
+```
+
+## Results and examples
+
+Compare WER across training phases and decoding methods separately, using the same held-out references and text normalization.
+
+## Reproduce the work
+
+Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.
+
+Python, PyTorch, Hugging Face transformers and datasets, audio libraries and PyCTCDecode. The large course speech corpus and trained models are external inputs.
+
+## Submitted artifacts
+
+- [notebook.ipynb](notebook.ipynb)
