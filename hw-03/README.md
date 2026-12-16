@@ -17,6 +17,10 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+### Experimental design
+
+The frozen stage trains the output side while keeping the pretrained acoustic representation fixed. Full fine-tuning can adapt those acoustic features to the course data. Compare greedy to greedy before attributing a difference to fine-tuning. The beam experiments measure a separate decoder change.
+
 ## Results and examples
 
 Compare WER across training phases and decoding methods separately, using the same held-out references and text normalization.
@@ -35,6 +39,10 @@ The relative reduction in the recorded greedy word error rate is about 47% on th
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.
 
 Python, PyTorch, Hugging Face transformers and datasets, audio libraries and PyCTCDecode. The large course speech corpus and trained models are external inputs.
+
+## Data access
+
+The evaluation uses the Amirkabir course corpus. CTC training uses a character vocabulary generated in the notebook. Keep the same reference normalization, vocabulary and data split to compare results.
 
 ## Submitted artifacts
 
