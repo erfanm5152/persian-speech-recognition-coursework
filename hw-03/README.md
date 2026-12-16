@@ -21,6 +21,15 @@ flowchart LR
 
 Compare WER across training phases and decoding methods separately, using the same held-out references and text normalization.
 
+### Recorded word error rates
+
+| Training phase | Greedy WER |
+| --- | ---: |
+| Frozen encoder | 32.79% |
+| Full fine-tuning | 17.44% |
+
+The relative reduction in the recorded greedy word error rate is about 47% on this split. The separate beam-search and language-model experiments are available in the submitted notebook.
+
 ## Reproduce the work
 
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.

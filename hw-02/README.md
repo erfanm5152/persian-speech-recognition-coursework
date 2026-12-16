@@ -19,6 +19,15 @@ flowchart LR
 
 ## Results and examples
 
+### Recorded word error rates
+
+| Model | Greedy WER | Best archived beam WER | Best beam width |
+| --- | ---: | ---: | ---: |
+| QuartzNet | 37.02% | 36.77% | 50 |
+| Conformer-CTC | 35.79% | 35.35% | 10 |
+
+These values come from the saved test output. Conformer-CTC has the lower error rate in both comparisons. For each model, the best tested beam is reported independently.
+
 ## Reproduce the work
 
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.
