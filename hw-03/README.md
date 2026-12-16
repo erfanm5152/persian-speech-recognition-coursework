@@ -34,6 +34,12 @@ Compare WER across training phases and decoding methods separately, using the sa
 
 The relative reduction in the recorded greedy word error rate is about 47% on this split. The separate beam-search and language-model experiments are available in the submitted notebook.
 
+### Reading the change in WER
+
+![Recorded greedy word error rate falls from 32.79 percent with a frozen encoder to 17.44 percent with full fine-tuning](greedy-word-error-rate.png)
+
+On the reported split, the difference is 15.35 percentage points with greedy decoding fixed. Word error rate divides substitutions, deletions and insertions by the number of reference words after the chosen normalization. For an invented four-word reference, one substituted word and one deleted word yield 2 ÷ 4 = 50% WER. The notebook includes decoding experiments that require their own comparison under matched training and text normalization settings.
+
 ## Reproduce the work
 
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.
