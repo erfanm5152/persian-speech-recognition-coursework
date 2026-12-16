@@ -21,6 +21,8 @@ flowchart LR
 
 The same Persian reference normalization and held-out utterances support the model comparison. Greedy decoding takes the leading token at each position. Beam search can preserve several competing transcript prefixes. The width trade-off is visible in the saved WER values; the widest tested beam does not produce the lowest error for either model.
 
+![Illustration of greedy and beam search consuming CTC frame scores](ctc-decoding-methods.png)
+
 ## Results and examples
 
 ### Recorded word error rates
