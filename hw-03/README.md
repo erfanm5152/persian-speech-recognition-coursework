@@ -53,3 +53,7 @@ The evaluation uses the Amirkabir course corpus. CTC training uses a character v
 ## Submitted artifacts
 
 - [notebook.ipynb](notebook.ipynb)
+
+### Synthetic transcript comparison
+
+For the invented Persian reference «کتاب روی میز است» and prediction «دفتر روی میز», one substitution and one deletion give 2/4 = 50% WER. Use the same text normalization for references and predictions before computing WER. The aggregate WER values above came from the coursework experiments.

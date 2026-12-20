@@ -17,3 +17,5 @@ The notebooks contain the coursework source and start with cleared outputs. Supp
 
 - [Exercise 02 data and access notes](hw-02/README.md#data-access)
 - [Exercise 03 data and access notes](hw-03/README.md#data-access)
+
+[Synthetic transcript comparison](hw-03/README.md#synthetic-transcript-comparison).
